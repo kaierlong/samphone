@@ -1,6 +1,15 @@
 # 2027保姆级美国手机号获取教程
 
-**一年 6.99 美元，平均每月约 0.58 美元。** 这是我在 Saily 官网选「包年」和「只获取号码」、用优惠码后实际付的价格。首年一次付清，实体卡、通话和发短信的费用另算。
+**首年花多少钱，之后怎么续费？** 我在 Saily 官网选「包年」和「只获取号码」，用码后首年实付 6.99 美元。需要实体卡的话，按我买 Xesim X1 的黑五到手价 13.20 美元计算，首年合计 20.19 美元。
+
+| 费用汇总（美元） | 手机原生支持 eSIM | 需另购 Xesim X1 |
+| --- | ---: | ---: |
+| 首年总费用 | 6.99 | 20.19 |
+| 首年月均费用 | 0.58 | 1.68 |
+| 后续每年保号费 | 11.99 | 11.99 |
+| 后续月均费用 | 1.00 | 1.00 |
+
+X1 卡费含寄往中国大陆的运费，只计入首年。两种方案都按订单显示的 11.99 美元／年估算续费。月均费用为当年总费用除以 12 的近似值。号码按年扣款，通话和发短信另计。
 
 如果你只是偶尔收一条登录短信，真正要考虑的是半年后换手机、忘记密码时，能不能再用同一个号码。下面从买号讲到续订。手机能直接安装 Saily eSIM 的读者，做到第三节就可以跳去查号码了。
 
@@ -25,7 +34,7 @@ Saily 由 NordVPN 团队推出。它提供美国 +1 号码，购买后通过 eSI
 
 - **手机和网络**　连上稳定的 Wi-Fi，确认能在 App Store 或 Google Play 下载并打开 Saily。后面必须用 App 验证身份。
 - **账号**　准备一个能长期收信的邮箱，或使用页面提供的 Google、Apple 登录方式。记住你选的是哪一种。
-- **有效护照**　我这次实测只有护照能完成认证，极不推荐使用身份证。手头只有身份证的话，建议先查[官方证件清单](https://support.saily.com/hc/zh-cn/articles/29288111980060)，再向客服确认能否办理。
+- **有效护照**　根据这次亲身经历，我强烈建议直接用护照认证。几天里，我先后用身份证尝试了三次，都没能通过验证。第三次失败后，原账号就无法再购买手机号了。我只好换用新账号重新购买，这次改用护照，一次就通过了。手头只有身份证的话，建议先查[官方证件清单](https://support.saily.com/hc/zh-cn/articles/29288111980060)，再向客服确认能否办理。
 - **Visa 卡**　确认可进行境外线上支付和订阅扣款。
 - **可安装的设备**　在手机设置里搜索「添加 eSIM」，再核对具体机型、销售地区和运营商锁。能安装第三方 eSIM 就不必买卡。否则先读[第四节](#选卡)，确认卡槽和机型兼容再下单。
 
@@ -82,6 +91,13 @@ Saily 由 NordVPN 团队推出。它提供美国 +1 号码，购买后通过 eSI
 
 打开 Saily，用网页下单时的登录方式进入。在主页或「配置文件」里找到刚买的电话号码套餐，点 **验证身份**。如果只看到购买入口，先对照收据核实账号，尤其注意 Apple 隐藏邮箱和普通邮箱可能不同。
 
+网页购买后，App 内的订单入口可能与下图不同。找到「验证您的身份」后，按图继续操作。
+
+<p align="center">
+<a href="images/saily-verify.jpg"><img src="images/saily-verify.jpg" alt="看到订单成功页后，点「验证您的身份」" width="295"></a>
+<a href="images/saily-continue.jpg"><img src="images/saily-continue.jpg" alt="阅读验证说明，点「继续」" width="295"></a>
+</p>
+
 ### 完成身份验证（KYC）
 
 1. 阅读验证说明，点「继续」，按提示允许使用相机。
@@ -89,12 +105,25 @@ Saily 由 NordVPN 团队推出。它提供美国 +1 号码，购买后通过 eSI
 3. 证件类型选 **护照**。翻到带照片的资料页，把四角完整放入取景框，避开反光，确认文字清楚再提交。
 4. 按屏幕提示完成人脸核验，等 App 显示验证通过。若仍在审核，先等结果。证件选项可能因签发地和验证流程而异。
 
+<p align="center">
+<a href="images/saily-country.jpg"><img src="images/saily-country.jpg" alt="持中国护照时，搜索并选择「中国」" width="295"></a>
+<a href="images/saily-verified.jpg"><img src="images/saily-verified.jpg" alt="看到「身份已通过验证」后点「继续」" width="295"></a>
+</p>
+
 ### 在「设置 eSIM」这里分两条路
 
 回到主页，点「设置 eSIM」。先决定最终用哪台设备，别把同一个二维码分别装到两台手机上。
 
 - **手机原生支持 eSIM**　选「当前设备」，按系统提示添加并启用线路，命名为 Saily。保留原来的主卡作为默认上网卡。回到 App 确认已安装，然后直接去[查看号码](#续订)。
-- **准备用 Xesim 实体卡**　选「在其他设备上使用」，调出安装二维码。可以在另一台自己的设备上展示，或临时保存到本机相册，供写卡时读取。不要公开分享二维码。
+- **准备用 Xesim 实体卡**　选「在其他设备上使用」（图中叫「在别人的设备上」），点「继续」调出安装二维码。可以在另一台自己的设备上展示，或临时保存到本机相册，供写卡时读取。不要公开分享二维码。
+
+<p align="center">
+<a href="images/saily-setup.jpg"><img src="images/saily-setup.jpg" alt="回到主页，点右侧「设置 eSIM」" width="235"></a>
+<a href="images/saily-device.jpg"><img src="images/saily-device.jpg" alt="写实体卡时选「在别人的设备上」，再点「继续」" width="235"></a>
+<a href="images/saily-qr.jpg"><img src="images/saily-qr.jpg" alt="安装码示例已打码，写卡时请用自己的二维码" width="235"></a>
+</p>
+
+图中二维码已打码。选择其他设备只是为了获取安装码，不需要把二维码发给别人。
 
 <a id="选卡"></a>
 
@@ -103,6 +132,8 @@ Saily 由 NordVPN 团队推出。它提供美国 +1 号码，购买后通过 eSI
 Xesim 是一张可以写入 eSIM 的实体卡。Saily 提供号码，Xesim 提供存放配置的卡片，两者分开购买。它会占用一个实体 SIM 卡槽。如果手机没有空余卡槽，先决定主卡怎么安排。
 
 **购买入口**　[Xesim 官网](https://xesim.cc)　·　结算优惠码 **`hsu85u`**。应用后核对折扣和运费，具体以结算页为准。
+
+我买的是 Xesim X1（含 5 次下载），寄到中国大陆，叠加黑五折扣后，含运费共付 **13.20 美元**。这是当时的活动价，仅供参考。
 
 | 你打算怎么用 | 建议版本 | 选择理由 |
 | --- | --- | --- |
@@ -119,11 +150,32 @@ Xesim 是一张可以写入 eSIM 的实体卡。Saily 提供号码，Xesim 提�
 
 ## 05　把 Saily 写到 Xesim 实体卡
 
+下面以 **X2** 为例。图中用的是 SIM2，请以自己手机的检测结果为准。X7 先通过蓝牙连接，界面可能略有不同。
+
 1. **装 App。** 扫包装上的下载码，或从 Xesim 官网进入「App 下载」。包装上的码只用来找软件，写入号码要用第三节生成的 Saily 二维码。
 2. **插卡并连接。** 把卡放入兼容卡槽，联网打开 Xesim。X1、X2 在检测通过的卡槽里识别，X7 按引导打开蓝牙并连接。确认 App 已显示你的卡再继续。
+
+<p align="center">
+<a href="images/xesim-app.jpg"><img src="images/xesim-app.jpg" alt="在应用商店核对 Xesim 名称和图标" width="295"></a>
+<a href="images/xesim-slot.png"><img src="images/xesim-slot.png" alt="示例中 X2 插在 SIM2，按自己的卡槽选择" width="295"></a>
+</p>
+
 3. **添加 eSIM。** 点「添加 eSIM」，选「相册」读取 Saily 安装码，或扫描另一台设备上显示的二维码。
 4. **下载并命名。** 核对配置，点「下载」，保持网络连接。完成后改名为「Saily 美国号」，以后换旅行流量包时就不容易选错。
+
+<p align="center">
+<a href="images/xesim-album.jpg"><img src="images/xesim-album.jpg" alt="点「添加 eSIM」，选「相册」读取安装码" width="295"></a>
+<a href="images/xesim-download.jpg"><img src="images/xesim-download.jpg" alt="确认供应商是 Saily，点底部「下载」" width="295"></a>
+</p>
+
 5. **启用并检查。** 在 Xesim 列表中打开新配置的开关，确认手机也已启用对应 SIM 卡槽。回到 Saily，检查 eSIM 是否显示已安装。
+
+<p align="center">
+<a href="images/xesim-switch.jpg"><img src="images/xesim-switch.jpg" alt="图中仍为 OFF，点右侧开关启用线路" width="295"></a>
+<a href="images/saily-installed.jpg"><img src="images/saily-installed.jpg" alt="回到 Saily，确认显示已安装在另一台设备上" width="295"></a>
+</p>
+
+图中的 **OFF** 表示线路还没打开。启用后再核对 Saily 的安装提示。若只打算收短信，看到通话套餐提示时无需立即加购。
 
 > **如果提示二维码已使用**，先看手机设置和 Xesim 列表里是否已经有这条线路。别急着删配置或反复扫码。保留报错信息和订单号，联系 [Saily 支持](https://support.saily.com/)确认能否重新安装。
 
@@ -148,4 +200,4 @@ Xesim 是一张可以写入 eSIM 的实体卡。Saily 提供号码，Xesim 提�
 
 2027 版 · 页面与资料核对日期为 2026 年 12 月 18 日。价格、可售状态和认证选项可能变化。
 
-参考 [阿西_出海的原帖](https://x.com/axichuhai/article/2108500284485812547)、[Saily 号码说明](https://support.saily.com/hc/en-us/articles/27948598334620-What-is-a-Saily-phone-number)、[短信与彩信规则](https://support.saily.com/hc/en-us/articles/27948666453404-How-do-SMS-and-MMS-work-with-Saily-phone-number)及 [Xesim 选购向导](https://xesim.cc/pages/choose-guide)。
+参考 [Saily 号码说明](https://support.saily.com/hc/en-us/articles/27948598334620-What-is-a-Saily-phone-number)、[短信与彩信规则](https://support.saily.com/hc/en-us/articles/27948666453404-How-do-SMS-and-MMS-work-with-Saily-phone-number)及 [Xesim 选购向导](https://xesim.cc/pages/choose-guide)。
