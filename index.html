@@ -25,6 +25,9 @@ figure{margin:24px 0;text-align:center}img{max-width:100%;display:block;margin:a
 .cost+p{font-size:.9em;color:#495f62}
 @media(max-width:520px){.cost:has(th:nth-child(3)) thead{display:table-header-group}.cost:has(th:nth-child(3)) tbody{display:table-row-group}.cost:has(th:nth-child(3)) tr{display:table-row}.cost:has(th:nth-child(3)) td,.cost th{display:table-cell;padding:10px 5px;line-height:1.45;font-size:13px;vertical-align:middle}.cost:has(th:nth-child(3)) td{border-top:1px solid #dae4de}}
 .cover{display:block;margin-bottom:clamp(16px,3vw,30px)}.cover img{width:100%;height:auto;border:0}
+.traffic{margin:28px 0 0;padding-top:16px;border-top:1px solid #ccdcd7;color:#546765;font-size:14px;text-align:center}
+.traffic span{display:inline-block;white-space:nowrap;margin:0 10px}
+.traffic b{color:#006c61;font-variant-numeric:tabular-nums}
 </style></head><body id="top"><header><div><b>+1</b>美国号码指南<small>SAILY　/　XESIM</small></div></header>
 <main><nav aria-label="文章目录"><small>文章目录</small><a href="#准备"><b>01</b>购买前准备</a><a href="#购买"><b>02</b>官网买号</a><a href="#激活"><b>03</b>App 激活</a><a href="#选卡"><b>04</b>选实体卡</a><a href="#写卡"><b>05</b>扫码写卡</a><a href="#续订"><b>06</b>查号与续订</a><a href="#top">↑　回到顶部</a></nav><article>
 <a class="cover" href="images/cover-2027-v2.png" target="_blank" rel="noopener"><img src="images/cover-2027-v2.png" width="1774" height="887" fetchpriority="high" alt="2027 保姆级美国手机号获取教程｜Saily 号码首年优惠价 6.99 美元，续费 11.99 美元／年。应用能否绑定以平台为准。"></a>
@@ -202,7 +205,12 @@ figure{margin:24px 0;text-align:center}img{max-width:100%;display:block;margin:a
 <footer>
 <p>2027 版 · 页面与资料核对日期为 2026 年 12 月 18 日。价格、可售状态和认证选项可能变化。</p>
 <p>参考 <a href="https://support.saily.com/hc/en-us/articles/27948598334620-What-is-a-Saily-phone-number">Saily 号码说明</a>、<a href="https://support.saily.com/hc/en-us/articles/27948666453404-How-do-SMS-and-MMS-work-with-Saily-phone-number">短信与彩信规则</a>及 <a href="https://xesim.cc/pages/choose-guide">Xesim 选购向导</a>。</p>
-</footer><a href="#top">回到顶部 ↑</a></article></main>
+</footer><a href="#top">回到顶部 ↑</a>
+<p class="traffic" hidden>
+ <span>累计访问量 <b id="busuanzi_value_site_pv"></b> 次</span>
+ <span>累计访客数 <b id="busuanzi_value_site_uv"></b> 人</span>
+</p>
+</article></main>
 <script>
 for(const code of document.querySelectorAll('code')){
  const btn=document.createElement('button')
@@ -212,4 +220,27 @@ for(const code of document.querySelectorAll('code')){
 const headings=[...document.querySelectorAll('h2')],links=document.querySelectorAll('nav a')
 function highlight(){let active=headings.filter(h=>h.getBoundingClientRect().top<125).length-1;links.forEach((link,i)=>link.classList.toggle('on',i===active))}
 addEventListener('scroll',highlight,{passive:true});highlight()
+</script>
+<script>
+// 两项数据都有效才显示，加载失败或超时后保持隐藏。
+if (location.protocol === 'https:' && location.hostname !== 'localhost') {
+ const stats = document.querySelector('.traffic')
+ const counters = [...stats.querySelectorAll('b')]
+ const script = document.createElement('script')
+ const observer = new MutationObserver(() => {
+   if (!counters.every(el => /^\d+$/.test(el.textContent.trim()))) return
+   stopWatching()
+   stats.hidden = false
+ })
+ function stopWatching() {
+   observer.disconnect()
+   clearTimeout(timeout)
+ }
+ const timeout = setTimeout(stopWatching, 8000)
+ observer.observe(stats, {childList:true, subtree:true, characterData:true})
+ script.onerror = stopWatching
+ script.async = true
+ script.src = 'https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js'
+ document.head.appendChild(script)
+}
 </script></body></html>
